@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Illustration Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1>ILLUSTRATION GALLERY</h1>
+      <p class="subtitle">Original Digital Artworks & Visual Archive</p>
+      
+      <!-- カテゴリフィルターボタン -->
+      <nav class="filter-nav" aria-label="作品カテゴリ">
+        <button type="button" class="filter-btn active" data-category="all">すべて</button>
+        <button type="button" class="filter-btn" data-category="original">オリジナル</button>
+        <button type="button" class="filter-btn" data-category="character">キャラクター</button>
+        <button type="button" class="filter-btn" data-category="landscape">風景・背景</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- イラスト一覧がJSで自動生成されます -->
+    <section id="galleryGrid" class="gallery-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Digital Illustration Gallery. All Rights Reserved.</p>
+  </footer>
+
+  <!-- 作品詳細モーダル（ライトボックス） -->
+  <div id="artModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content">
+      <button type="button" class="close-btn" id="closeModalBtn" aria-label="閉じる">&times;</button>
+      <div class="modal-body">
+        <div class="modal-image-wrap">
+          <img id="modalImage" src="" alt="">
+        </div>
+        <div class="modal-info">
+          <span id="modalCategory" class="modal-tag">カテゴリ</span>
+          <h2 id="modalTitle">作品タイトル</h2>
+          <p id="modalDate" class="modal-date">制作日: 2026.11</p>
+          <p id="modalDesc" class="modal-desc">ここに作品の解説や使用ソフトなどのコメントが入ります。</p>
+          <div class="modal-meta">
+            <span>使用ツール: <strong id="modalTool">CLIP STUDIO PAINT</strong></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
